@@ -10,7 +10,7 @@ export interface ExtendedRadioInfo extends RadioInfo {
 
 export const RADIO_DATA: ExtendedRadioInfo = {
   name: "Al Houda Media",
-  logo: "https://images.unsplash.com/photo-1519802772250-a52a9af0eacb?q=80&w=400&auto=format&fit=crop",
+  logo: "https://raw.githubusercontent.com/sadekhinformatique/RADIO-AL-HOUDA-/main/logo al houda média.png",
   streamUrl: "https://radioiqrabf-1.ice.infomaniak.ch/radioiqra-bf-128.mp3",
   tvStreamUrl: "https://radioiqrabf-1.radiohls.infomaniak.com/radioiqrabf-1/manifest.m3u8",
   description: "Le premier groupe de média de confession musulmane au Burkina Faso. Radio, Télévision et Digital.",
